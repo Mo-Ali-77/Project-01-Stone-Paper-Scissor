@@ -1,5 +1,11 @@
 # 🪨📄✂️ Stone, Paper, and Scissors Project.
 
+<p align="center">
+  <img src="assets/PlayerWinner.png" width="250" alt="Player Winner" />
+  <img src="assets/ComputerWinner.png" width="250" alt="Computer Winner" />
+</p>
+
+
 ## 📝 description
 The Stone, Paper, and Scissors project is a simple yet meaningful implementation of the classic game. 
 Through this project, I learned how to structure and master code using the **divide and conquer strategy**, breaking down complex problems into smaller, manageable parts.
