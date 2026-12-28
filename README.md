@@ -37,10 +37,10 @@ I am still continuing our amazing educational journey.
 ## 📬 Contact
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/mohammed-ali-alamoudi" target="_blank">
+    <a href="https://www.linkedin.com/in/moalialamoudi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://instagram.com/mohammed_ali_al_amoudi" target="_blank">
+  <a href="https://instagram.com/moalialamoudi" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://x.com/moalialamoudi" target="_blank">
@@ -87,10 +87,10 @@ I am still continuing our amazing educational journey.
 ## 📬 للتواصل
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/mohammed-ali-alamoudi" target="_blank">
+    <a href="https://www.linkedin.com/in/moalialamoudi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://instagram.com/mohammed_ali_al_amoudi" target="_blank">
+  <a href="https://instagram.com/moalialamoudi" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://x.com/moalialamoudi" target="_blank">
